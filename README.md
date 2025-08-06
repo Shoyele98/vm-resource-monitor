@@ -53,10 +53,3 @@ Disk usage OK: 50%
 Memory usage is high: 82.1%
 ```
 
-## Author
-
-Toba Shoyele
-
-## License
-
-This project is open-source and available under the [MIT License](LICENSE).
